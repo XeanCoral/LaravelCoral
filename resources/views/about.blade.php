@@ -1,89 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Xean's Life! </title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-        /* Background Gradient */
-        body {
-            background: linear-gradient(to right, #74ebd5, #ACB6E5);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Xean Therapist</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
 
-        /* Content Box */
-        .about-section {
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 15px;
-            box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
-            margin-top: 50px;
-            margin-bottom: 50px;
-        }
+  <style>
+    body {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      font-family: 'Inter', 'Segoe UI', sans-serif;
+      min-height: 100vh;
+    }
 
-        /* Heading Style */
-        .about-section h1 {
-            font-weight: bold;
-            color: #333;
-        }
+    /* Navbar */
+    .navbar {
+      background: rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: white !important;
+    }
+    .nav-link {
+      color: rgba(255, 255, 255, 0.85) !important;
+      transition: 0.3s;
+    }
+    .nav-link:hover {
+      color: #fff !important;
+      text-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+    }
 
-        /* Paragraph Style */
-        .about-section p {
-            color: #555;
-            line-height: 1.7;
-        }
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      color: white;
+      background: linear-gradient(135deg, rgba(102,126,234,0.9), rgba(118,75,162,0.9));
+      border-radius: 20px;
+      margin: 30px auto;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
 
-        /* Footer */
-        footer {
-            background: rgba(255, 255, 255, 0.9);
-            border-top: 1px solid #ddd;
-        }
-    </style>
+    /* Section Cards */
+    .about-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(15px);
+      border-radius: 15px;
+      padding: 30px;
+      margin-bottom: 30px;
+      color: white;
+      transition: 0.3s;
+    }
+    .about-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+    .about-card h2 {
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .about-card p {
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.85);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+  </style>
 </head>
 <body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
-        <a class="navbar-brand font-weight-bold" href="/">Xean</a>
-        <div class="collapse navbar-collapse">
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
-                <li class="nav-item active"><a class="nav-link" href="/about">About Us</a></li>
-                <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
-                <li class="nav-item"><a class="nav-link" href="/info">More Info</a></li>
-            </ul>
-        </div>
-    </nav>
 
-    <!-- About Section -->
-    <div class="container">
-        <div class="about-section">
-            <h1 class="text-center mb-4">About My Life as an IT Student</h1>
-            <p class="lead text-center">
-                Being an IT student is not easy. It is a mix of late nights, endless problems, and small victories that keep me going.  
-            </p>
-            <p>
-                There are days when I feel tired because of long hours in front of the computer. 
-                I spend time fixing errors that never seem to end. Sometimes, I question myself if I am good enough for this course. 
-                The pressure of deadlines, projects, and exams can be heavy, and it makes me feel overwhelmed.  
-            </p>
-            <p>
-                But in those struggles, I also learn important lessons. I learn patience when I debug codes again and again. 
-                I learn determination when I try to finish a project even if I fail many times. 
-                I learn that asking for help is not weakness, but a way to grow with others.  
-            </p>
-            <p>
-                Life as an IT student is not perfect, but it is meaningful. Every error fixed and every project finished 
-                reminds me why I chose this path. It is not only about computers, but also about discipline, hard work, and hope for the future.  
-            </p>
-            <p>
-                My journey in IT is filled with struggles, but these struggles shape me into becoming stronger, wiser, and ready for the challenges ahead.  
-            </p>
-        </div>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <a class="navbar-brand" href="/">Xean Therapist</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+        <li class="nav-item active"><a class="nav-link" href="/about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="/info">More Info</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="container">
+    <div class="hero">
+      <h1>About Xean Therapist</h1>
+      <p>Connecting Life, Social Environment, Technology, and Problems</p>
     </div>
 
-    <footer class="text-center py-3">
-        <small>&copy; {{ date('Y') }} Xean. All Rights Reserved.</small>
-    </footer>
+    <!-- Concept Section -->
+    <div class="about-card">
+      <h2><i class="fas fa-network-wired"></i> Our Concept</h2>
+      <p><strong>Xean Therapist</strong> is built on the idea that technology is not separate from life—it's a part of our everyday struggles, growth, and community.</p>
+    </div>
+
+    <div class="row">
+      <div class="col-md-6">
+        <div class="about-card">
+          <h2><i class="fas fa-leaf"></i> Life</h2>
+          <p>Technology touches everything we do—studying, working, and communicating. We make learning about it natural and connected to real-life experiences.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="about-card">
+          <h2><i class="fas fa-users"></i> Social Environment</h2>
+          <p>Technology should bring people closer, not apart. We build a supportive community where students and enthusiasts share, collaborate, and grow together.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-md-6">
+        <div class="about-card">
+          <h2><i class="fas fa-microchip"></i> Technology</h2>
+          <p>Instead of being overwhelming, technology becomes a tool for empowerment. We break down complex ideas into simple lessons and real projects.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="about-card">
+          <h2><i class="fas fa-tools"></i> Problems</h2>
+          <p>Errors and struggles are not failures—they are opportunities. We transform mistakes into lessons, proving every problem has a solution with patience and support.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Closing -->
+    <div class="about-card">
+      <h2><i class="fas fa-lightbulb"></i> In Short</h2>
+      <p><strong>Xean Therapist</strong> connects life, people, and technology by transforming struggles into shared learning experiences. It's not just about tutorials—it's about resilience, confidence, and community in a digital world.</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <small>&copy; 2025 Xean Therapist. All Rights Reserved.</small>
+  </footer>
+
 </body>
 </html>

@@ -25,9 +25,8 @@ Route::get('/about', function () {
     return view('about');
 })->name('about');
 
-Route::get('/moreinfo', function () {
-    return view('info'); // your blade file is "info.blade.php"
-})->name('moreinfo');
+Route::get('/moreinfo', [App\Http\Controllers\MoreInfoController::class, 'create'])->name('moreinfo');
+Route::post('/moreinfo', [App\Http\Controllers\MoreInfoController::class, 'store'])->name('moreinfo.store');
 
 // Contact form (frontend)
 Route::get('/contact', [ContactController::class, 'create'])->name('contact.create');
@@ -38,4 +37,7 @@ Route::prefix('admin')->group(function () {
     Route::get('/contacts', [ContactController::class, 'index'])->name('contacts.index');
     Route::get('/contacts/{contact}', [ContactController::class, 'show'])->name('contacts.show');
     Route::delete('/contacts/{contact}', [ContactController::class, 'destroy'])->name('contacts.destroy');
+    
+    // More Info submissions admin
+    Route::get('/moreinfo', [App\Http\Controllers\MoreInfoController::class, 'index'])->name('admin.moreinfo');
 });

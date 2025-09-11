@@ -11,7 +11,8 @@
     <style>
         body {
             font-family: 'Nunito', sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: #000000;
+            color: #ffffff;
             min-height: 100vh;
             margin: 0;
             position: relative;
@@ -24,32 +25,29 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: 
-                radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
-                radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%),
-                radial-gradient(circle at 40% 40%, rgba(120, 219, 255, 0.2) 0%, transparent 50%);
+            background: transparent;
             z-index: -1;
             pointer-events: none;
         }
         
         .navbar {
-            background: rgba(255, 255, 255, 0.95) !important;
+            background: rgba(0, 0, 0, 0.95) !important;
             backdrop-filter: blur(10px);
             border-bottom: 1px solid rgba(255, 255, 255, 0.2);
         }
         
         .navbar-brand {
-            color: #667eea !important;
-            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            color: #ffffff !important;
+            text-shadow: 0 2px 4px rgba(255,255,255,0.1);
         }
         
         .nav-link {
-            color: #555 !important;
+            color: #cccccc !important;
             transition: all 0.3s ease;
         }
         
         .nav-link:hover {
-            color: #667eea !important;
+            color: #ffffff !important;
             transform: translateY(-2px);
         }
         
@@ -105,7 +103,7 @@
     <div class="floating-shapes"></div>
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
       <a class="navbar-brand font-weight-bold" href="/">Xean's Life!</a>
       <button class="navbar-toggler" type="button" data-toggle="collapse" 
               data-target="#navbarNav" aria-controls="navbarNav" 

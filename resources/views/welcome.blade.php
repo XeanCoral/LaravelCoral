@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Laravel</title>
+    <title>Xean Therapist</title>
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
@@ -39,7 +39,7 @@
 
    <!-- Navbar -->
 <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
-  <a class="navbar-brand font-weight-bold" href="/">Xean's Life!</a>
+  <a class="navbar-brand font-weight-bold" href="/">Xean Therapist</a>
   <button class="navbar-toggler" type="button" data-toggle="collapse" 
           data-target="#navbarNav" aria-controls="navbarNav" 
           aria-expanded="false" aria-label="Toggle navigation">
@@ -49,19 +49,17 @@
   <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ml-auto">
           <li class="nav-item active"><a class="nav-link" href="/">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="/about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
           <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
           <li class="nav-item"><a class="nav-link" href="/moreinfo">More Info</a></li>
       </ul>
   </div>
 </nav>
 
-    </nav>
-
     <!-- Hero Section -->
     <div class="hero">
         <div class="text-center">
-            <h1>Welcome to the Xean Life!</h1>
+            <h1>Welcome to Xean Therapist</h1>
             <p></p>
             <a href="/about" class="btn btn-primary btn-lg mt-3">About Us</a>
         </div>
@@ -70,7 +68,7 @@
     <!-- Custom Section -->
     <div id="routers" class="text-center p-4">
         <div style="color: #c04949ff; font-size: 20px;"> 
-            Welcome to Xean!
+            Welcome User!
         </div>
     </div>
 
