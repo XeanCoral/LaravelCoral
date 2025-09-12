@@ -11,7 +11,7 @@
     <style>
         body {
             font-family: 'Nunito', sans-serif;
-            background: #000000;
+            background: #4169E1;
             color: #ffffff;
             min-height: 100vh;
             margin: 0;
@@ -31,7 +31,7 @@
         }
         
         .navbar {
-            background: rgba(0, 0, 0, 0.95) !important;
+            background: #4169E1(0, 0, 0, 0.95) !important;
             backdrop-filter: blur(10px);
             border-bottom: 1px solid rgba(255, 255, 255, 0.2);
         }
@@ -104,7 +104,7 @@
 
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
-      <a class="navbar-brand font-weight-bold" href="/">Xean's Life!</a>
+      <a class="navbar-brand font-weight-bold" href="/">Xean's Therapist</a>
       <button class="navbar-toggler" type="button" data-toggle="collapse" 
               data-target="#navbarNav" aria-controls="navbarNav" 
               aria-expanded="false" aria-label="Toggle navigation">

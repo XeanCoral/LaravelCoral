@@ -9,7 +9,7 @@
 
   <style>
     body {
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      background: #4169E1;
       font-family: 'Inter', 'Segoe UI', sans-serif;
       min-height: 100vh;
     }
@@ -39,7 +39,7 @@
       text-align: center;
       padding: 100px 20px;
       color: white;
-      background: linear-gradient(135deg, rgba(102,126,234,0.9), rgba(118,75,162,0.9));
+      background: #4169E1;
       border-radius: 20px;
       margin: 30px auto;
       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);

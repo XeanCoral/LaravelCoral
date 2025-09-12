@@ -18,7 +18,7 @@
             background-color: #f8f9fa;
         }
         .hero {
-            background: url('https://picsum.photos/1600/600?blur=3') center/cover no-repeat;
+            background: url('https://picsum.photos/1920/1080') center/cover no-repeat;
             height: 80vh;
             display: flex;
             align-items: center;
@@ -49,7 +49,7 @@
   <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ml-auto">
           <li class="nav-item active"><a class="nav-link" href="/">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="/about">About Us</a></li>
           <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
           <li class="nav-item"><a class="nav-link" href="/moreinfo">More Info</a></li>
       </ul>

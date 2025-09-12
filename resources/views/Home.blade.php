@@ -23,7 +23,7 @@
 <body class="antialiased" style="background-color: #ffffffff;">
     <div id="routers">
         <div style="color: #c04949ff; font-size: 20px; padding: 20px;"> 
-            Welcome to Xean!
+            Welcome to User!
         </div>
     </div>
     <script src="/js/app.js"></script>

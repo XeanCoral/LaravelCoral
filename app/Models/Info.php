@@ -8,4 +8,10 @@ use Illuminate\Database\Eloquent\Model;
 class Info extends Model
 {
     use HasFactory;
+
+    // Fields that can be mass-assigned
+    protected $fillable = [
+        'name',
+        'message',
+    ];
 }
